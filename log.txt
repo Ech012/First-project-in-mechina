@@ -1,0 +1,105 @@
+Document URL : https://en.wikipedia.org/wiki/Elon_Musk
+musk : 232
+company : 33
+trump : 27
+tesla : 27
+musks : 26
+spacex : 26
+later : 21
+billion : 18
+described : 18
+over : 18
+first : 17
+epstein : 16
+million : 16
+became : 16
+since : 16
+ceo : 16
+political : 15 SUSPICIOUS
+year : 14
+during : 14
+including : 14
+twitter : 14
+equivalent : 13
+two : 12
+children : 12
+january : 12
+made : 12
+service : 12
+grok : 11
+february : 11
+then : 11
+second : 11
+stock : 11
+university : 11
+public : 11
+stated : 10
+lawsuit : 10
+launched : 10 SUSPICIOUS
+time : 10
+one : 10
+government : 10
+Document does not appear suspicious
+Images
+
+//upload.wikimedia.org/wikipedia/en/thumb/8/8c/Extended-protection-shackle.svg/20px-Extended-protection-shackle.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+sunscreen : 0.1850195676088333
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg/250px-Elon_Musk_-_54820081119_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+suit : 0.3746812343597412
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Elon_Musk_Signature.svg/250px-Elon_Musk_Signature.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+matchstick : 0.02094932086765766
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Elon_Musk_%283x4_close_cropped%29.jpg/120px-Elon_Musk_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Windsor tie : 0.47966358065605164
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Elon_Musk_and_the_Neuralink_Future.jpg/250px-Elon_Musk_and_the_Neuralink_Future.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+theater curtain : 0.26123636960983276
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/40px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Windsor tie : 0.4188186824321747
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/2/22/Elon_Musk_%2854350004520%29.jpg/250px-Elon_Musk_%2854350004520%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+chain saw : 0.2701471447944641
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/1/12/Isaac_Herzog_in_Beit_HaNassi%2C_November_2023_%28GPOHZ02222_2%29.jpeg/250px-Isaac_Herzog_in_Beit_HaNassi%2C_November_2023_%28GPOHZ02222_2%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+restaurant : 0.221835657954216
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikidata-logo.svg/40px-Wikidata-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Band Aid : 0.09560108184814453
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/3/36/Department_of_Government_Efficiency_icon.png/120px-Department_of_Government_Efficiency_icon.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+puck : 0.11138300597667694
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Maple_Leaf_%28from_roundel%29.svg/20px-Maple_Leaf_%28from_roundel%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+analog clock : 0.17618922889232635
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/6/66/DodgerBlue_flag_waving.svg/20px-DodgerBlue_flag_waving.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+panpipe : 0.5425880551338196
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Earth_Day_Flag.png/40px-Earth_Day_Flag.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+analog clock : 0.22041001915931702
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/1/14/Crystal_energy.svg/20px-Crystal_energy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+oil filter : 0.33539876341819763
+                    this image is not suspicicous
+
+//upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Crystal_Clear_app_linneighborhood.svg/20px-Crystal_Clear_app_linneighborhood.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+wall clock : 0.287411093711853
+                    this image is not suspicicous
+
+**************************************************
